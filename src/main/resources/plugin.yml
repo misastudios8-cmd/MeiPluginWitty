@@ -1,0 +1,14 @@
+name: MeiPlugin
+version: '1.0'
+main: cz.mei.plugin.Main
+api-version: '1.21'
+commands:
+  meiplugin:
+    description: Hlavni menu
+    permission: meiplugin.op
+  bot:
+    description: Ovladani botu
+    permission: meiplugin.op
+permissions:
+  meiplugin.op:
+    default: op

@@ -1,0 +1,30 @@
+SESTAVENI (.jar)
+A) Na pocitaci: nainstaluj JDK 21 a Maven, ve slozce spust:  mvn package
+   (nebo otevri slozku v IntelliJ IDEA a dej Maven > package)
+   Vysledek: target/MeiPlugin-1.0.jar
+B) Bez instalace: nahraj obsah slozky (i skrytou .github) na GitHub,
+   zalozka Actions > build > stahni artifact MeiPlugin.
+
+Jar dej do plugins/ a restartuj server (Paper 1.21.11, Java 21).
+
+POUZITI (jen OP)
+/meiplugin              hlavni menu
+/bot spawn 5 mace clown
+/bot random 10
+/bot attack Hrac | stop | list | rename stare nove | remove
+Boti utoci na hrace, ktereho jsi naposledy hitnul (plati 5 minut).
+V creative a spectator na nikoho neutoci.
+
+UNDERWORLD (v Netheru pod bedrockem)
+1. ZALOHUJ svet. Vypni server a smaz world/dimensions/minecraft/the_nether/region (na 1.21.11: world_nether/DIM-1/region) (stare chunky Underworld nedostanou).
+2. V config/paper-global.yml nastav v unsupported-settings:
+   allow-permanent-block-break-exploits: true
+   allow-headless-pistons: true
+3. Spust server: plugin vytvori datapack a v konzoli napise RESTARTUJ.
+4. Restartuj. Nether ted saha do y=-512.
+Zpet nahoru: elytrou ke sve dire, nebo nether portalem.
+Kdo smi stavet: /meiplugin > Underworld.
+
+ZAJETI (hrad 10000 10000): zautoc na krale a kdyz mas max 4 srdce a zadny totem, chyti te.
+Odpovez do chatu ano / ne. Ven z vezeni: 3x3 dvere na zapadni strane spodniho patra,
+hod MACE pred hopper.

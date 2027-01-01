@@ -1,0 +1,16 @@
+leader: "_________"
+max-bots: 100
+join-messages: true
+show-health: true
+# skiny: jmena skutecnych uctu, jejichz skin se ma pouzit
+skins:
+  NORMAL: []
+  NULL: []
+  CLOWN: []
+  BANDIT: []
+  KEEPER: []
+# Soul Keeperi
+keeper:
+  trim-pattern: ward
+  trim-material: quartz
+  ghast-every-blocks: 5000
